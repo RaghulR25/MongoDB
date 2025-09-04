@@ -1,0 +1,4 @@
+_id,task_id,topic_id,user_id,submitted,date
+68b91c65afce8e3ebe041572,1,1,1,true,2020-10-06
+68b91c65afce8e3ebe041573,2,2,2,false,2020-10-16
+68b91c65afce8e3ebe041574,3,3,3,true,2020-11-03
